@@ -3,5 +3,5 @@ Welcome to the my-blog-practice wiki!
 
 ## Clone the repository
 ```sh
-git clone https://github.com/YOUR_USERNAME/my-blog-practice.git
+git clone https://github.com/Youvasrisoleti/my-blog-practice.git
 cd my-blog-practice
